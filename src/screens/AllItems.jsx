@@ -18,7 +18,7 @@ const AllItems = ({ data }) => {
           </View>
         )
         }
-
+        contentContainerStyle={{gap:10}}
       />
     </View>
 
@@ -44,7 +44,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 15,
     paddingVertical:10,
     borderRadius: 7,
-    marginVertical:5
+    // marginVertical:5
   },
   itemText:{
     fontWeight: "400",
